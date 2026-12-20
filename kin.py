@@ -5,7 +5,7 @@ for i in range(1,n+1):
     sum = i**b
 if sum == n:
         print(n)
-
+#badrinath
 n = int(input("enter Pin "))
 i = 3
 while i == 0:
